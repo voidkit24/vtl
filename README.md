@@ -1,6 +1,6 @@
 # vtl: Incident Timeline Generator
 
-[![CI](https://github.com/MrWaifu24/vtl/actions/workflows/ci.yml/badge.svg)](https://github.com/MrWaifu24/vtl/actions/workflows/ci.yml)
+[![CI](https://github.com/voidkit24/vtl/actions/workflows/ci.yml/badge.svg)](https://github.com/voidkit24/vtl/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)](pyproject.toml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 <a href="https://www.namtao.com/0rwx/"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/ai-w-dark.svg"><img src=".github/ai-w-light.svg" alt="AI use: Level W (Write), with help from an AI co-writer" height="20"></picture></a>
@@ -162,15 +162,15 @@ Syslog lines don't include a year. `vtl` resolves the year from the file's modif
 ## Install
 
 ```sh
-pipx install git+https://github.com/MrWaifu24/vtl
+pipx install git+https://github.com/voidkit24/vtl
 # or
-uv tool install git+https://github.com/MrWaifu24/vtl
+uv tool install git+https://github.com/voidkit24/vtl
 ```
 
 From source:
 
 ```sh
-git clone https://github.com/MrWaifu24/vtl && cd vtl
+git clone https://github.com/voidkit24/vtl && cd vtl
 uv sync
 uv run vtl --wazuh samples/alerts.json --windows samples/windows.xml --linux samples/auth.log --year 2026
 ```

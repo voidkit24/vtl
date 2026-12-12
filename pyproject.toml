@@ -24,8 +24,8 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/MrWaifu24/vtl"
-Issues = "https://github.com/MrWaifu24/vtl/issues"
+Homepage = "https://github.com/voidkit24/vtl"
+Issues = "https://github.com/voidkit24/vtl/issues"
 
 [project.scripts]
 vtl = "vtl.cli:main"
